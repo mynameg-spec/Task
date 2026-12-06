@@ -1,7 +1,6 @@
 """
 ==============================================================================
  Pytest test cases for Task - 12 (Dynamic XPath on https://www.guvi.in/)
- Level : Beginner
 ==============================================================================
 
 Each test function checks ONE requirement from the task sheet.
