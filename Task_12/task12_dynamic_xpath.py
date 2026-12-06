@@ -1,8 +1,6 @@
 """
 ==============================================================================
  Task - 12 : Dynamic XPath Validation on https://www.guvi.in/
- Level    : Beginner
- Author   : Gayatri
 ==============================================================================
 
 WHAT THIS SCRIPT DOES (in plain English)
