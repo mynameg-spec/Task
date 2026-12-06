@@ -1,0 +1,3 @@
+selenium>=4.15
+behave>=1.2.6
+allure-behave>=2.13

@@ -1,0 +1,4 @@
+{
+  "wrong_password": {"username": "VALID_USER", "password": "this-password-is-wrong-123"},
+  "unknown_user":   {"username": "nobody.here@example.com", "password": "this-password-is-wrong-123"}
+}
