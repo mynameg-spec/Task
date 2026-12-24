@@ -1,0 +1,8 @@
+{
+  "valid": {"first": "Test", "last": "User", "postal": "400001"},
+  "invalid": [
+    {"first": "",     "last": "User", "postal": "400001", "message": "First Name is required"},
+    {"first": "Test", "last": "",     "postal": "400001", "message": "Last Name is required"},
+    {"first": "Test", "last": "User", "postal": "",       "message": "Postal Code is required"}
+  ]
+}

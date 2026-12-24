@@ -1,0 +1,8 @@
+[
+  {"case": "wrong password",   "username": "standard_user", "password": "wrong",        "message": "Username and password do not match"},
+  {"case": "unknown user",     "username": "nobody",        "password": "secret_sauce", "message": "Username and password do not match"},
+  {"case": "capital letters",  "username": "STANDARD_USER", "password": "secret_sauce", "message": "Username and password do not match"},
+  {"case": "SQL style input",  "username": "' OR '1'='1",   "password": "' OR '1'='1",  "message": "Username and password do not match"},
+  {"case": "empty username",   "username": "",              "password": "secret_sauce", "message": "Username is required"},
+  {"case": "empty password",   "username": "standard_user", "password": "",             "message": "Password is required"}
+]

@@ -1,0 +1,164 @@
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:25 Clicked menu button
+INFO     pages.base_page:base_page.py:25 Clicked logout link
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Backpack
+INFO     pages.base_page:base_page.py:25 Clicked cart icon
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     root:test_tc01_login_users.py:26 standard_user logged in after 0.3 seconds
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     root:test_tc01_login_users.py:26 problem_user logged in after 0.2 seconds
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     root:test_tc01_login_users.py:26 performance_glitch_user logged in after 5.2 seconds
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     root:test_tc01_login_users.py:26 error_user logged in after 0.2 seconds
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     root:test_tc01_login_users.py:26 visual_user logged in after 0.3 seconds
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:25 Clicked cart icon
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.inventory_page:inventory_page.py:37 Random seed 4396 chose: [('Sauce Labs Bolt T-Shirt', 15.99), ('Sauce Labs Backpack', 29.99), ('Test.allTheThings() T-Shirt (Red)', 15.99), ('Sauce Labs Bike Light', 9.99)]
+INFO     root:test_tc05_to_07_cart.py:23 Selected: Sauce Labs Bolt T-Shirt - $15.99
+INFO     root:test_tc05_to_07_cart.py:23 Selected: Sauce Labs Backpack - $29.99
+INFO     root:test_tc05_to_07_cart.py:23 Selected: Test.allTheThings() T-Shirt (Red) - $15.99
+INFO     root:test_tc05_to_07_cart.py:23 Selected: Sauce Labs Bike Light - $9.99
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.inventory_page:inventory_page.py:37 Random seed 4396 chose: [('Sauce Labs Bolt T-Shirt', 15.99), ('Sauce Labs Backpack', 29.99), ('Test.allTheThings() T-Shirt (Red)', 15.99), ('Sauce Labs Bike Light', 9.99)]
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Bolt T-Shirt
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Backpack
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Test.allTheThings() T-Shirt (Red)
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Bike Light
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.inventory_page:inventory_page.py:37 Random seed 4396 chose: [('Sauce Labs Bolt T-Shirt', 15.99), ('Sauce Labs Backpack', 29.99), ('Test.allTheThings() T-Shirt (Red)', 15.99), ('Sauce Labs Bike Light', 9.99)]
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Bolt T-Shirt
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Backpack
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Test.allTheThings() T-Shirt (Red)
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Bike Light
+INFO     pages.base_page:base_page.py:25 Clicked cart icon
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.inventory_page:inventory_page.py:37 Random seed 4 chose: [('Sauce Labs Bike Light', 9.99), ('Sauce Labs Bolt T-Shirt', 15.99), ('Sauce Labs Backpack', 29.99), ('Sauce Labs Onesie', 7.99)]
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Bike Light
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Bolt T-Shirt
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Backpack
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Onesie
+INFO     pages.base_page:base_page.py:25 Clicked cart icon
+INFO     pages.base_page:base_page.py:25 Clicked checkout button
+INFO     pages.base_page:base_page.py:32 Filled first name
+INFO     pages.base_page:base_page.py:32 Filled last name
+INFO     pages.base_page:base_page.py:32 Filled postal code
+INFO     pages.base_page:base_page.py:25 Clicked continue button
+INFO     root:test_tc08_checkout.py:41 Order summary saved. Item total $63.96
+INFO     pages.base_page:base_page.py:25 Clicked finish button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.inventory_page:inventory_page.py:37 Random seed 1 chose: [('Sauce Labs Bike Light', 9.99)]
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Bike Light
+INFO     pages.base_page:base_page.py:25 Clicked cart icon
+INFO     pages.base_page:base_page.py:25 Clicked checkout button
+INFO     pages.base_page:base_page.py:32 Filled first name
+INFO     pages.base_page:base_page.py:32 Filled last name
+INFO     pages.base_page:base_page.py:32 Filled postal code
+INFO     pages.base_page:base_page.py:25 Clicked continue button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.inventory_page:inventory_page.py:37 Random seed 1 chose: [('Sauce Labs Bike Light', 9.99)]
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Bike Light
+INFO     pages.base_page:base_page.py:25 Clicked cart icon
+INFO     pages.base_page:base_page.py:25 Clicked checkout button
+INFO     pages.base_page:base_page.py:32 Filled first name
+INFO     pages.base_page:base_page.py:32 Filled last name
+INFO     pages.base_page:base_page.py:32 Filled postal code
+INFO     pages.base_page:base_page.py:25 Clicked continue button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.inventory_page:inventory_page.py:37 Random seed 1 chose: [('Sauce Labs Bike Light', 9.99)]
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Bike Light
+INFO     pages.base_page:base_page.py:25 Clicked cart icon
+INFO     pages.base_page:base_page.py:25 Clicked checkout button
+INFO     pages.base_page:base_page.py:32 Filled first name
+INFO     pages.base_page:base_page.py:32 Filled last name
+INFO     pages.base_page:base_page.py:32 Filled postal code
+INFO     pages.base_page:base_page.py:25 Clicked continue button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Backpack
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Bike Light
+INFO     pages.base_page:base_page.py:25 Clicked menu button
+INFO     pages.base_page:base_page.py:25 Clicked reset app state link
+INFO     pages.base_page:base_page.py:25 Clicked close menu button
+INFO     pages.base_page:base_page.py:25 Clicked cart icon
+INFO     pages.base_page:base_page.py:32 Filled username
+INFO     pages.base_page:base_page.py:32 Filled password
+INFO     pages.base_page:base_page.py:25 Clicked login button
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Backpack
+INFO     pages.base_page:base_page.py:25 Clicked Add to cart for Sauce Labs Bike Light
+INFO     pages.base_page:base_page.py:25 Clicked menu button
+INFO     pages.base_page:base_page.py:25 Clicked reset app state link
+INFO     pages.base_page:base_page.py:25 Clicked close menu button

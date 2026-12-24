@@ -1,0 +1,11 @@
+{
+  "password": "secret_sauce",
+  "accounts": [
+    {"username": "standard_user",           "can_login": true,  "message": ""},
+    {"username": "problem_user",            "can_login": true,  "message": ""},
+    {"username": "performance_glitch_user", "can_login": true,  "message": ""},
+    {"username": "error_user",              "can_login": true,  "message": ""},
+    {"username": "visual_user",             "can_login": true,  "message": ""},
+    {"username": "locked_out_user",         "can_login": false, "message": "Sorry, this user has been locked out."}
+  ]
+}

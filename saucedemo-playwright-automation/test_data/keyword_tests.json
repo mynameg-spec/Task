@@ -1,0 +1,22 @@
+{
+  "login and logout": [
+    ["open_site"],
+    ["login", "standard_user", "secret_sauce"],
+    ["check_title", "Products"],
+    ["logout"],
+    ["check_login_screen"]
+  ],
+  "add one product": [
+    ["open_site"],
+    ["login", "standard_user", "secret_sauce"],
+    ["add_to_cart", "Sauce Labs Backpack"],
+    ["check_cart_count", "1"],
+    ["open_cart"],
+    ["check_title", "Your Cart"]
+  ],
+  "locked user": [
+    ["open_site"],
+    ["login", "locked_out_user", "secret_sauce"],
+    ["check_error", "locked out"]
+  ]
+}
